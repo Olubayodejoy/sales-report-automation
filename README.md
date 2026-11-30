@@ -1,46 +1,48 @@
-# Customer Support Ticket Tracker & Analytics Dashboard
+# Sales Report Automation & Dashboard
 
 ## Project Overview
-An Excel-based operational analytics project designed 
-to monitor customer support tickets, evaluate service 
-performance and support improvements in customer service.
+An Excel-based business intelligence project designed to 
+automate sales reporting, monitor business performance 
+and support data-driven decision-making.
 
 ## Project Objectives
-- Monitor customer support ticket volumes.
-- Track ticket statuses and resolution performance.
-- Identify patterns in customer support requests.
-- Evaluate operational efficiency.
-- Support informed customer service decisions.
+- Analyze sales and revenue trends.
+- Identify top-performing products and salespersons.
+- Monitor key sales performance indicators.
+- Automate repetitive reporting processes.
+- Present business insights through an interactive dashboard.
 
 ## Tools and Technologies
 - Microsoft Excel
+- Visual Basic for Applications (VBA)
 - PivotTables
 - PivotCharts
 - Excel Formulas
 - Slicers
-- Data Visualization
 
 ## Methodology
-1. Data cleaning and preparation.
-2. Exploratory data analysis.
-3. Key performance indicator development.
-4. Ticket classification and performance analysis.
-5. Interactive dashboard development.
+1. Data preparation and cleaning.
+2. Data transformation and organization.
+3. KPI calculation.
+4. PivotTable and chart development.
+5. Report automation using VBA.
+6. Interactive dashboard development.
 
 ## Dashboard Preview
 
-![Customer Support Dashboard](customer-support-dashboard.png)
+![Sales Dashboard](sales-dashboard.png)
 
 ## Project Deliverables
-- Excel ticket tracking workbook
-- Interactive analytics dashboard
+- Excel workbook
+- Interactive sales dashboard
+- Report automation functionality
 - Project documentation
 
 ## How to Use
 1. Download the Excel workbook.
 2. Open it using Microsoft Excel.
-3. Navigate to the dashboard worksheet.
-4. Use the available filters to explore ticket performance.
+3. Enable macros if required and after reviewing the VBA code.
+4. Explore the dashboard and use the available filters.
 
 ## Author
 Joy Olubayode
